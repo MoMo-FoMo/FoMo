@@ -1,0 +1,22 @@
+# Pinned to the versions the published LendingClub numbers were produced with.
+# Python 3.10.
+
+torch==2.6.0
+sentence-transformers==3.3.1
+transformers==4.47.1
+
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+
+# Baselines
+xgboost==3.2.0
+lightgbm==4.6.0
+catboost==1.2.10
+tabpfn==8.0.8
+
+# Optional: only needed to regenerate LLM training descriptions or LLM probes
+# (any OpenAI-compatible endpoint — vLLM, Ollama, TGI, OpenAI).
+openai==2.41.1

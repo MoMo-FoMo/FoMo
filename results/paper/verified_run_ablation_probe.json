@@ -1,0 +1,17 @@
+{
+  "Brief keyword": {
+    "Loan Default (AUC)": 0.5560390241765963,
+    "High Int. Rate (AUC)": 0.6096345376477874,
+    "Int. Rate Reg (rho)": 0.27098285342327844
+  },
+  "GPT-4o (default)": {
+    "Loan Default (AUC)": 0.638474384564278,
+    "High Int. Rate (AUC)": 0.7409855745716157,
+    "Int. Rate Reg (rho)": 0.49687092996213233
+  },
+  "Negation (diagnostic)": {
+    "Loan Default (AUC)": 0.4111727399632666,
+    "High Int. Rate (AUC)": 0.31308610223443784,
+    "Int. Rate Reg (rho)": 0.31699579005490686
+  }
+}

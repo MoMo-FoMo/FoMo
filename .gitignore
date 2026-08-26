@@ -1,0 +1,19 @@
+# Built locally, never committed: the Kaggle CSV, the derived sample and
+# descriptions, and trained weights.
+/data/
+/checkpoints/
+
+# Results are regenerated; the published ones live in results/paper/
+results/*.json
+results/*.md
+!results/paper/
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+catboost_info/
+.pytest_cache/

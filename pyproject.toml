@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fomo-lendingclub"
+version = "1.0.0"
+description = "FoMo: language-aligned zero-shot and few-shot tabular inference (LendingClub release)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Van The Le"},
+  {name = "Trung Nghia Duong"},
+  {name = "Quang Dan Tran"},
+  {name = "Tien Thinh Nguyen"},
+  {name = "Nguyen Tu Duc Ngo"},
+  {name = "Thi Ha Yen Tang"},
+]
+keywords = ["tabular", "zero-shot", "few-shot", "contrastive", "credit-risk", "ICDM"]
+classifiers = [
+  "Programming Language :: Python :: 3.10",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["fomo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
